@@ -35,7 +35,7 @@ data "aws_ami" "amazon_linux" {
   }
 }
 
-resource "aws_instance" "app" {
+resource "aws_instance" "app" { 
   ami                    = data.aws_ami.amazon_linux.id
   instance_type          = var.instance_type
   key_name               = "cloud-engineer-key-1"
